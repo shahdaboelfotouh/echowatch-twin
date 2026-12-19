@@ -1,13 +1,4 @@
-data/
-outputs/**
-!outputs/**/
-!outputs/**/*.md
-ECHOWATCH_v1.0_team/
-backup_before_*/
 __pycache__/
 *.pyc
-*.joblib
-*.csv
-*.csv.gz
-.write_test
 .venv/
+.write_test
